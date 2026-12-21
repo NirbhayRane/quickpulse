@@ -1,0 +1,272 @@
+product_id,product_name,category,brand,price,mrp,margin_percentage,shelf_life_days,min_stock_level,max_stock_level
+100001,DailyHarvest Capsicum 500 g,Fruits & Vegetables,DailyHarvest,43.00,48.00,20.0,5,40,160
+100002,FarmNest Banana 12 pcs,Fruits & Vegetables,FarmNest,93.00,106.00,20.0,5,41,164
+100003,FarmNest Onion 2 kg,Fruits & Vegetables,FarmNest,71.00,72.00,20.0,5,44,176
+100004,GreenBasket Potato 2 kg,Fruits & Vegetables,GreenBasket,69.00,77.00,20.0,5,38,190
+100005,GreenBasket Onion 2 kg,Fruits & Vegetables,GreenBasket,72.00,73.00,20.0,5,44,176
+100006,GreenBasket Onion 1 kg,Fruits & Vegetables,GreenBasket,43.00,47.00,20.0,5,43,215
+100007,FarmNest Apple 4 pcs,Fruits & Vegetables,FarmNest,149.00,166.00,20.0,5,41,123
+100008,FarmNest Banana 6 pcs,Fruits & Vegetables,FarmNest,55.00,58.00,20.0,5,39,156
+100009,FarmNest Tomato 1 kg,Fruits & Vegetables,FarmNest,80.00,82.00,20.0,5,43,172
+100010,GreenBasket Lemon 250 g,Fruits & Vegetables,GreenBasket,29.00,32.00,20.0,5,42,210
+100011,FarmNest Potato 1 kg,Fruits & Vegetables,FarmNest,37.00,40.00,20.0,5,40,120
+100012,FarmNest Onion 1 kg,Fruits & Vegetables,FarmNest,38.00,40.00,20.0,5,44,220
+100013,DailyHarvest Potato 2 kg,Fruits & Vegetables,DailyHarvest,70.00,77.00,20.0,5,41,123
+100014,DailyHarvest Banana 6 pcs,Fruits & Vegetables,DailyHarvest,48.00,54.00,20.0,5,38,152
+100015,DailyHarvest Lemon 250 g,Fruits & Vegetables,DailyHarvest,29.00,33.00,20.0,5,41,205
+100016,GreenBasket Potato 1 kg,Fruits & Vegetables,GreenBasket,38.00,39.00,20.0,5,43,172
+100017,GreenBasket Tomato 1 kg,Fruits & Vegetables,GreenBasket,76.00,78.00,20.0,5,45,135
+100018,DailyHarvest Potato 1 kg,Fruits & Vegetables,DailyHarvest,34.00,37.00,20.0,5,46,230
+100019,DailyHarvest Carrot 500 g,Fruits & Vegetables,DailyHarvest,47.00,50.00,20.0,5,44,132
+100020,DailyHarvest Onion 1 kg,Fruits & Vegetables,DailyHarvest,41.00,46.00,20.0,5,39,117
+100021,GreenBasket Banana 6 pcs,Fruits & Vegetables,GreenBasket,48.00,54.00,20.0,5,40,160
+100022,GreenBasket Apple 1 kg,Fruits & Vegetables,GreenBasket,316.00,334.00,20.0,5,44,176
+100023,FarmNest Lemon 250 g,Fruits & Vegetables,FarmNest,31.00,35.00,20.0,5,46,138
+100024,DailyHarvest Tomato 500 g,Fruits & Vegetables,DailyHarvest,42.00,46.00,20.0,5,39,195
+100025,DailyHarvest Apple 4 pcs,Fruits & Vegetables,DailyHarvest,171.00,174.00,20.0,5,43,172
+100026,DailyHarvest Banana 12 pcs,Fruits & Vegetables,DailyHarvest,90.00,103.00,20.0,5,38,190
+100027,GreenBasket Carrot 500 g,Fruits & Vegetables,GreenBasket,44.00,49.00,20.0,5,46,230
+100028,MilkyWay Farms Butter 100 g,Dairy & Breakfast,MilkyWay Farms,57.00,65.00,12.0,120,49,147
+100029,Morning Dew Cheese Slices 200 g,Dairy & Breakfast,Morning Dew,136.00,156.00,12.0,180,48,240
+100030,Gokulam Paneer 500 g,Dairy & Breakfast,Gokulam,183.00,203.00,12.0,10,45,180
+100031,Morning Dew Paneer 200 g,Dairy & Breakfast,Morning Dew,101.00,108.00,12.0,10,47,235
+100032,MilkyWay Farms Cheese Slices 200 g,Dairy & Breakfast,MilkyWay Farms,141.00,146.00,12.0,180,45,180
+100033,MilkyWay Farms White Bread 400 g,Dairy & Breakfast,MilkyWay Farms,37.00,38.00,12.0,5,50,150
+100034,Gokulam White Bread 400 g,Dairy & Breakfast,Gokulam,37.00,38.00,12.0,5,42,126
+100035,MilkyWay Farms Eggs 6 pcs,Dairy & Breakfast,MilkyWay Farms,52.00,56.00,12.0,15,43,172
+100036,Morning Dew Paneer 500 g,Dairy & Breakfast,Morning Dew,180.00,195.00,12.0,10,45,225
+100037,MilkyWay Farms Toned Milk 500 ml,Dairy & Breakfast,MilkyWay Farms,33.00,34.00,12.0,3,49,196
+100038,Gokulam Butter 100 g,Dairy & Breakfast,Gokulam,65.00,66.00,12.0,120,45,225
+100039,Gokulam Toned Milk 1 L,Dairy & Breakfast,Gokulam,57.00,61.00,12.0,3,48,240
+100040,Morning Dew Eggs 6 pcs,Dairy & Breakfast,Morning Dew,45.00,45.00,12.0,15,43,215
+100041,MilkyWay Farms Curd 1 kg,Dairy & Breakfast,MilkyWay Farms,66.00,68.00,12.0,7,43,129
+100042,MilkyWay Farms Eggs 12 pcs,Dairy & Breakfast,MilkyWay Farms,94.00,100.00,12.0,15,44,176
+100043,Gokulam Cheese Slices 200 g,Dairy & Breakfast,Gokulam,142.00,151.00,12.0,180,43,215
+100044,Gokulam Eggs 12 pcs,Dairy & Breakfast,Gokulam,86.00,97.00,12.0,15,50,150
+100045,Morning Dew Brown Bread 400 g,Dairy & Breakfast,Morning Dew,50.00,51.00,12.0,5,45,180
+100046,MilkyWay Farms Butter 500 g,Dairy & Breakfast,MilkyWay Farms,116.00,132.00,12.0,120,48,144
+100047,MilkyWay Farms Toned Milk 1 L,Dairy & Breakfast,MilkyWay Farms,57.00,59.00,12.0,3,48,192
+100048,Morning Dew Butter 500 g,Dairy & Breakfast,Morning Dew,111.00,122.00,12.0,120,50,200
+100049,Gokulam Paneer 200 g,Dairy & Breakfast,Gokulam,86.00,89.00,12.0,10,46,138
+100050,MilkyWay Farms Curd 400 g,Dairy & Breakfast,MilkyWay Farms,36.00,36.00,12.0,7,50,200
+100051,Morning Dew Eggs 12 pcs,Dairy & Breakfast,Morning Dew,85.00,91.00,12.0,15,49,245
+100052,Morning Dew Curd 400 g,Dairy & Breakfast,Morning Dew,33.00,33.00,12.0,7,50,150
+100053,Morning Dew Curd 1 kg,Dairy & Breakfast,Morning Dew,62.00,68.00,12.0,7,43,129
+100054,MilkyWay Farms Paneer 200 g,Dairy & Breakfast,MilkyWay Farms,90.00,98.00,12.0,10,45,135
+100055,Rasoi Pride Turmeric Powder 200 g,Grocery & Staples,Rasoi Pride,78.00,89.00,10.0,365,32,96
+100056,Annapurna Select Toor Dal 1 kg,Grocery & Staples,Annapurna Select,333.00,347.00,10.0,365,35,140
+100057,Kisan Choice Chilli Powder 100 g,Grocery & Staples,Kisan Choice,60.00,66.00,10.0,365,34,170
+100058,Rasoi Pride Sunflower Oil 1 L,Grocery & Staples,Rasoi Pride,149.00,156.00,10.0,365,38,190
+100059,Rasoi Pride Salt 1 kg,Grocery & Staples,Rasoi Pride,26.00,27.00,10.0,365,32,96
+100060,Rasoi Pride Toor Dal 1 kg,Grocery & Staples,Rasoi Pride,325.00,338.00,10.0,365,32,160
+100061,Kisan Choice Sugar 1 kg,Grocery & Staples,Kisan Choice,46.00,47.00,10.0,365,35,175
+100062,Kisan Choice Wheat Flour 1 kg,Grocery & Staples,Kisan Choice,65.00,70.00,10.0,365,38,114
+100063,Annapurna Select Poha 500 g,Grocery & Staples,Annapurna Select,42.00,47.00,10.0,365,36,108
+100064,Rasoi Pride Sugar 2 kg,Grocery & Staples,Rasoi Pride,84.00,92.00,10.0,365,32,128
+100065,Kisan Choice Basmati Rice 5 kg,Grocery & Staples,Kisan Choice,253.00,274.00,10.0,365,37,148
+100066,Annapurna Select Salt 1 kg,Grocery & Staples,Annapurna Select,29.00,29.00,10.0,365,31,155
+100067,Annapurna Select Chilli Powder 100 g,Grocery & Staples,Annapurna Select,61.00,61.00,10.0,365,38,152
+100068,Annapurna Select Toor Dal 500 g,Grocery & Staples,Annapurna Select,166.00,177.00,10.0,365,32,96
+100069,Kisan Choice Sugar 2 kg,Grocery & Staples,Kisan Choice,90.00,102.00,10.0,365,30,90
+100070,Rasoi Pride Toor Dal 500 g,Grocery & Staples,Rasoi Pride,169.00,178.00,10.0,365,31,155
+100071,Annapurna Select Sunflower Oil 1 L,Grocery & Staples,Annapurna Select,159.00,182.00,10.0,365,36,180
+100072,Kisan Choice Basmati Rice 1 kg,Grocery & Staples,Kisan Choice,133.00,150.00,10.0,365,33,99
+100073,Annapurna Select Turmeric Powder 100 g,Grocery & Staples,Annapurna Select,44.00,45.00,10.0,365,30,120
+100074,Annapurna Select Wheat Flour 1 kg,Grocery & Staples,Annapurna Select,65.00,73.00,10.0,365,36,180
+100075,Annapurna Select Basmati Rice 1 kg,Grocery & Staples,Annapurna Select,152.00,156.00,10.0,365,34,170
+100076,Kisan Choice Turmeric Powder 100 g,Grocery & Staples,Kisan Choice,38.00,43.00,10.0,365,30,90
+100077,Kisan Choice Toor Dal 1 kg,Grocery & Staples,Kisan Choice,292.00,307.00,10.0,365,37,111
+100078,Kisan Choice Toor Dal 500 g,Grocery & Staples,Kisan Choice,-154.00,163.00,10.0,365,33,132
+100079,Annapurna Select Wheat Flour 5 kg,Grocery & Staples,Annapurna Select,125.00,132.00,10.0,365,34,170
+100080,Kisan Choice Salt 1 kg,Grocery & Staples,Kisan Choice,28.00,29.00,10.0,365,38,114
+100081,Annapurna Select Sugar 1 kg,Grocery & Staples,Annapurna Select,45.00,46.00,10.0,365,34,136
+100082,Crunchora Namkeen Mix 200 g,Snacks & Munchies,Crunchora,59.00,63.00,25.0,180,38,190
+100083,Crunchora Popcorn 80 g,Snacks & Munchies,Crunchora,40.00,44.00,25.0,180,40,200
+100084,SnackJoy Namkeen Mix 400 g,Snacks & Munchies,SnackJoy,99.00,109.00,25.0,180,40,160
+100085,Nibblo Chocolate Bar 100 g,  SNACKS & MUNCHIES ,Nibblo,90.00,98.00,25.0,180,36,144
+100086,Nibblo Roasted Peanuts 200 g,Snacks & Munchies,Nibblo,50.00,52.00,25.0,180,34,102
+100087,Nibblo Potato Chips 150 g,Snacks & Munchies,Nibblo,57.00,61.00,25.0,180,39,156
+100088,Nibblo Nachos 150 g,Snacks & Munchies,Nibblo,74.00,79.00,25.0,180,42,210
+100089,Nibblo Cream Biscuits 150 g,Snacks & Munchies,Nibblo,33.00,34.00,25.0,180,35,175
+100090,Crunchora Namkeen Mix 400 g,Snacks & Munchies,Crunchora,109.00,111.00,25.0,180,39,117
+100091,Nibblo Potato Chips 90 g,Snacks & Munchies,Nibblo,32.00,36.00,25.0,180,37,111
+100092,Nibblo Popcorn 80 g,Snacks & Munchies,Nibblo,37.00,42.00,25.0,180,37,185
+100093,SnackJoy Chocolate Bar 100 g,Snacks & Munchies,SnackJoy,93.00,99.00,25.0,180,35,175
+100094,Crunchora Roasted Peanuts 200 g,Snacks & Munchies,Crunchora,52.00,56.00,25.0,180,40,120
+100095,Crunchora Potato Chips 150 g,Snacks & Munchies,Crunchora,54.00,61.00,25.0,180,34,102
+100096,SnackJoy Popcorn 80 g,Snacks & Munchies,SnackJoy,43.00,44.00,25.0,180,37,185
+100097,Crunchora Potato Chips 90 g,Snacks & Munchies,Crunchora,31.00,34.00,25.0,180,34,102
+100098,SnackJoy Cream Biscuits 150 g,Snacks & Munchies,SnackJoy,35.00,39.00,25.0,180,41,205
+100099,Nibblo Cookies 200 g,Snacks & Munchies,Nibblo,62.00,68.00,25.0,180,41,205
+100100,SnackJoy Potato Chips 90 g,Snacks & Munchies,SnackJoy,33.00,37.00,25.0,180,40,200
+100101,Crunchora Sev 200 g,Snacks & Munchies,Crunchora,45.00,50.00,25.0,180,36,144
+100102,Nibblo Chocolate Bar 50 g,Snacks & Munchies,Nibblo,45.00,51.00,25.0,180,37,148
+100103,SnackJoy Roasted Peanuts 200 g,Snacks & Munchies,SnackJoy,54.00,58.00,25.0,180,42,126
+100104,Crunchora Chocolate Bar 100 g,Snacks & Munchies,Crunchora,83.00,92.00,25.0,180,35,105
+100105,Crunchora Cookies 200 g,Snacks & Munchies,Crunchora,58.00,66.00,25.0,180,39,117
+100106,Crunchora Chocolate Bar 50 g,Snacks & Munchies,Crunchora,43.00,45.00,25.0,180,37,111
+100107,SnackJoy Namkeen Mix 200 g,Snacks & Munchies,SnackJoy,58.00,62.00,25.0,180,35,140
+100108,Nibblo Namkeen Mix 200 g,Snacks & Munchies,Nibblo,57.00,58.00,25.0,180,40,160
+100109,CoolSip Cola 750 ml,Cold Drinks & Juices,CoolSip,43.00,49.00,20.0,180,33,165
+100110,Fizzora Cola 2 L,Cold Drinks & Juices,Fizzora,78.00,85.00,20.0,180,32,160
+100111,CoolSip Apple Juice 1 L,Cold Drinks & Juices,CoolSip,106.00,108.00,20.0,180,32,128
+100112,CoolSip Mineral Water 1 L,Cold Drinks & Juices,CoolSip,19.00,20.00,20.0,180,30,90
+100113,Fizzora Cola 750 ml,Cold Drinks & Juices,Fizzora,40.00,45.00,20.0,180,31,124
+100114,CoolSip Energy Drink 250 ml,Cold Drinks & Juices,CoolSip,107.00,111.00,20.0,180,32,96
+100115,Fizzora Apple Juice 1 L,Cold Drinks & Juices,Fizzora,117.00,118.00,20.0,180,34,136
+100116,Fizzora Buttermilk 500 ml,Cold Drinks & Juices,Fizzora,24.00,27.00,20.0,180,27,135
+100117,CoolSip Buttermilk 500 ml,Cold Drinks & Juices,CoolSip,23.00,26.00,20.0,180,26,78
+100118,PulpFresh Cola 750 ml,Cold Drinks & Juices,PulpFresh,44.00,46.00,20.0,180,28,112
+100119,PulpFresh Cola 2 L,Cold Drinks & Juices,PulpFresh,80.00,86.00,20.0,180,29,116
+100120,PulpFresh Mango Drink 1.2 L,Cold Drinks & Juices,PulpFresh,143.00,156.00,20.0,180,28,140
+100121,PulpFresh Apple Juice 1 L,Cold Drinks & Juices,PulpFresh,122.00,140.00,20.0,180,28,84
+100122,CoolSip Orange Juice 1 L,Cold Drinks & Juices,CoolSip,114.00,124.00,20.0,180,30,120
+100123,PulpFresh Mineral Water 5 L,Cold Drinks & Juices,PulpFresh,38.00,38.00,20.0,180,29,145
+100124,Fizzora Mineral Water 5 L,Cold Drinks & Juices,Fizzora,41.00,42.00,20.0,180,29,116
+100125,PulpFresh Orange Juice 1 L,Cold Drinks & Juices,PulpFresh,120.00,134.00,20.0,180,27,135
+100126,PulpFresh Energy Drink 250 ml,Cold Drinks & Juices,PulpFresh,118.00,127.00,20.0,180,31,155
+100127,Fizzora Energy Drink 250 ml,Cold Drinks & Juices,Fizzora,109.00,120.00,20.0,180,34,102
+100128,CoolSip Cola 2 L,Cold Drinks & Juices,CoolSip,83.00,84.00,20.0,180,33,132
+100129,PulpFresh Buttermilk 500 ml,Cold Drinks & Juices,PulpFresh,26.00,29.00,20.0,180,33,132
+100130,CoolSip Mineral Water 5 L,Cold Drinks & Juices,CoolSip,36.00,41.00,20.0,180,34,136
+100131,Fizzora Mineral Water 1 L,Cold Drinks & Juices,Fizzora,21.00,23.00,20.0,180,34,136
+100132,Fizzora Mango Drink 1.2 L,Cold Drinks & Juices,Fizzora,134.00,140.00,20.0,180,30,90
+100133,Fizzora Iced Tea 350 ml,Cold Drinks & Juices,Fizzora,65.00,68.00,20.0,180,27,108
+100134,CoolSip Mango Drink 1.2 L,Cold Drinks & Juices,CoolSip,129.00,140.00,20.0,180,33,165
+100135,PulpFresh Mango Drink 600 ml,Cold Drinks & Juices,PulpFresh,70.00,75.00,20.0,180,26,104
+100136,FrostBite Kitchen Instant Noodles 280 g,Instant & Frozen Food,FrostBite Kitchen,54.00,60.00,22.0,270,28,112
+100137,HeatnEat Ready Poha 80 g,Instant & Frozen Food,HeatnEat,47.00,50.00,22.0,270,27,135
+100138,QuickChef Frozen Paratha 5 pcs,Instant & Frozen Food,QuickChef,109.00,114.00,22.0,270,30,150
+100139,HeatnEat Ice Cream 700 ml,Instant & Frozen Food,HeatnEat,182.00,189.00,22.0,270,26,78
+100140,HeatnEat Frozen Peas 1 kg,Instant & Frozen Food,HeatnEat,182.00,185.00,22.0,270,27,135
+100141,QuickChef Pasta 500 g,Instant & Frozen Food,QuickChef,83.00,85.00,22.0,270,24,120
+100142,QuickChef Ice Cream 700 ml,Instant & Frozen Food,QuickChef,183.00,199.00,22.0,270,30,90
+100143,HeatnEat Veg Momos 400 g,Instant & Frozen Food,HeatnEat,152.00,157.00,22.0,270,26,78
+100144,FrostBite Kitchen Pasta 500 g,Instant & Frozen Food,FrostBite Kitchen,74.00,75.00,22.0,270,30,90
+100145,HeatnEat Instant Noodles 280 g,Instant & Frozen Food,HeatnEat,61.00,64.00,22.0,270,30,90
+100146,HeatnEat Frozen Paratha 5 pcs,Instant & Frozen Food,HeatnEat,115.00,117.00,22.0,270,29,87
+100147,FrostBite Kitchen Frozen Paratha 5 pcs,Instant & Frozen Food,FrostBite Kitchen,114.00,122.00,22.0,270,29,116
+100148,QuickChef Instant Noodles 280 g,Instant & Frozen Food,QuickChef,53.00,55.00,22.0,270,22,88
+100149,FrostBite Kitchen Veg Momos 400 g,Instant & Frozen Food,FrostBite Kitchen,132.00,140.00,22.0,270,23,69
+100150,HeatnEat Pasta 500 g,Instant & Frozen Food,HeatnEat,78.00,80.00,22.0,270,22,110
+100151,QuickChef Frozen Peas 500 g,Instant & Frozen Food,QuickChef,100.00,115.00,22.0,270,23,69
+100152,QuickChef Cup Soup 55 g,Instant & Frozen Food,QuickChef,36.00,39.00,22.0,270,28,140
+100153,FrostBite Kitchen Frozen Peas 500 g,Instant & Frozen Food,FrostBite Kitchen,87.00,92.00,22.0,270,30,120
+100154,HeatnEat Frozen Peas 500 g,Instant & Frozen Food,HeatnEat,88.00,92.00,22.0,270,28,140
+100155,HeatnEat Instant Noodles 560 g,Instant & Frozen Food,HeatnEat,97.00,111.00,22.0,270,23,69
+100156,FrostBite Kitchen Instant Noodles 560 g,Instant & Frozen Food,FrostBite Kitchen,109.00,120.00,22.0,270,26,78
+100157,QuickChef Frozen Peas 1 kg,Instant & Frozen Food,QuickChef,166.00,168.00,22.0,270,30,90
+100158,FrostBite Kitchen Frozen Peas 1 kg,Instant & Frozen Food,FrostBite Kitchen,171.00,178.00,22.0,270,29,87
+100159,HeatnEat French Fries 420 g,Instant & Frozen Food,HeatnEat,117.00,129.00,22.0,270,26,104
+100160,QuickChef Ready Poha 80 g,Instant & Frozen Food,QuickChef,42.00,48.00,22.0,270,25,125
+100161,FrostBite Kitchen Ready Poha 80 g,Instant & Frozen Food,FrostBite Kitchen,47.00,50.00,22.0,270,25,125
+100162,FrostBite Kitchen French Fries 420 g,Instant & Frozen Food,FrostBite Kitchen,116.00,132.00,22.0,270,24,72
+100163,PureGlow Toothpaste 150 g,Personal Care,PureGlow,92.00,106.00,30.0,730,18,90
+100164,PureGlow Shampoo 340 ml,Personal Care,PureGlow,371.00,413.00,30.0,730,18,54
+100165,PureGlow Toothbrush 2 pcs,Personal Care,PureGlow,41.00,47.00,30.0,730,25,75
+100166,FreshAura Shampoo 340 ml,Personal Care,FreshAura,383.00,419.00,30.0,730,24,96
+100167,PureGlow Deodorant 150 ml,Personal Care,PureGlow,212.00,223.00,30.0,730,25,100
+100168,Nirmal Care Hair Oil 200 ml,Personal Care,Nirmal Care,108.00,122.00,30.0,730,19,76
+100169,FreshAura Bath Soap 4 x 100 g,Personal Care,FreshAura,86.00,90.00,30.0,730,25,100
+100170,Nirmal Care Body Lotion 250 ml,Personal Care,Nirmal Care,238.00,239.00,30.0,730,26,78
+100171,FreshAura Face Wash 100 ml,Personal Care,FreshAura,157.00,160.00,30.0,730,23,92
+100172,Nirmal Care Shampoo 340 ml,Personal Care,Nirmal Care,374.00,411.00,30.0,730,18,90
+100173,FreshAura Deodorant 150 ml,Personal Care,FreshAura,192.00,197.00,30.0,730,18,72
+100174,FreshAura Toothpaste 150 g,Personal Care,FreshAura,99.00,108.00,30.0,730,25,75
+100175,FreshAura Shampoo 180 ml,Personal Care,FreshAura,173.00,176.00,30.0,730,26,104
+100176,Nirmal Care Bath Soap 4 x 100 g,Personal Care,,86.00,88.00,30.0,730,25,125
+100177,PureGlow Hair Oil 200 ml,Personal Care,PureGlow,115.00,127.00,30.0,730,21,84
+100178,Nirmal Care Toothbrush 2 pcs,Personal Care,Nirmal Care,41.00,44.00,30.0,730,26,78
+100179,Nirmal Care Toothpaste 150 g,Personal Care,Nirmal Care,106.00,113.00,30.0,730,19,57
+100180,Nirmal Care Hand Wash 250 ml,Personal Care,Nirmal Care,89.00,96.00,30.0,730,20,100
+100181,PureGlow Bath Soap 4 x 100 g,Personal Care,PureGlow,84.00,89.00,30.0,730,22,88
+100182,Nirmal Care Deodorant 150 ml,Personal Care,Nirmal Care,212.00,227.00,30.0,730,21,63
+100183,PureGlow Bath Soap 100 g,Personal Care,PureGlow,45.00,50.00,30.0,730,26,78
+100184,PureGlow Face Wash 100 ml,Personal Care,PureGlow,175.00,195.00,30.0,730,22,88
+100185,FreshAura Hair Oil 200 ml,Personal Care,FreshAura,109.00,113.00,30.0,730,26,78
+100186,Nirmal Care Shampoo 180 ml,Personal Care,Nirmal Care,176.00,198.00,30.0,730,22,110
+100187,FreshAura Hand Wash 250 ml,Personal Care,FreshAura,95.00,107.00,30.0,730,25,100
+100188,FreshAura Toothbrush 2 pcs,Personal Care,FreshAura,41.00,43.00,30.0,730,23,115
+100189,PureGlow Body Lotion 250 ml,Personal Care,PureGlow,219.00,248.00,30.0,730,23,115
+100190,CleanMate Toilet Cleaner 1 L,Household Care,CleanMate,167.00,177.00,25.0,730,20,100
+100191,GharShine Dish Soap 500 ml,Household Care,GharShine,110.00,118.00,25.0,730,19,76
+100192,CleanMate Toilet Cleaner 500 ml,Household Care,CleanMate,94.00,103.00,25.0,730,24,96
+100193,GharShine Toilet Cleaner 500 ml,Household Care,GharShine,104.00,110.00,25.0,730,26,104
+100194,SparkleHome Toilet Cleaner 500 ml,Household Care,SparkleHome,99.00,112.00,25.0,730,25,75
+100195,SparkleHome Tissue Roll 2 pcs,Household Care,SparkleHome,73.00,80.00,25.0,730,21,84
+100196,CleanMate Room Freshener 220 ml,Household Care,CleanMate,179.00,191.00,25.0,730,19,57
+100197,GharShine Room Freshener 220 ml,Household Care,GharShine,172.00,183.00,25.0,730,19,95
+100198,CleanMate Tissue Roll 2 pcs,Household Care,CleanMate,69.00,69.00,25.0,730,18,54
+100199,GharShine Dish Soap 1 L,Household Care,GharShine,184.00,196.00,25.0,730,23,69
+100200,CleanMate Dish Soap 500 ml,Household Care,CleanMate,102.00,105.00,25.0,730,20,60
+100201,GharShine Scrub Pad 3 pcs,Household Care,GharShine,31.00,34.00,25.0,730,24,72
+100202,CleanMate Glass Cleaner 500 ml,Household Care,CleanMate,92.00,95.00,25.0,730,20,100
+100203,CleanMate Scrub Pad 3 pcs,Household Care,CleanMate,29.00,32.00,25.0,730,22,88
+100204,SparkleHome Floor Cleaner 1 L,Household Care,SparkleHome,143.00,146.00,25.0,730,26,104
+100205,GharShine Floor Cleaner 1 L,Household Care,GharShine,144.00,158.00,25.0,730,22,88
+100206,SparkleHome Dish Soap 1 L,Household Care,SparkleHome,199.00,224.00,25.0,730,25,75
+100207,GharShine Detergent Powder 1 kg,Household Care,GharShine,168.00,171.00,25.0,730,25,100
+100208,CleanMate Floor Cleaner 1 L,Household Care,CleanMate,134.00,154.00,25.0,730,22,88
+100209,GharShine Detergent Powder 3 kg,Household Care,GharShine,263.00,274.00,25.0,730,24,120
+100210,SparkleHome Toilet Cleaner 1 L,Household Care,SparkleHome,197.00,224.00,25.0,730,18,90
+100211,CleanMate Dish Soap 1 L,Household Care,CleanMate,192.00,214.00,25.0,730,22,66
+100212,GharShine Glass Cleaner 500 ml,Household Care,GharShine,94.00,97.00,25.0,730,23,69
+100213,SparkleHome Garbage Bags 30 pcs,Household Care,SparkleHome,89.00,97.00,25.0,730,20,100
+100214,CleanMate Garbage Bags 30 pcs,Household Care,CleanMate,89.00,100.00,25.0,730,22,66
+100215,SparkleHome Scrub Pad 3 pcs,Household Care,SparkleHome,31.00,31.00,25.0,730,20,80
+100216,GharShine Tissue Roll 2 pcs, household care  ,GharShine,69.00,71.00,25.0,730,24,72
+100217,BabyBloom Baby Lotion 200 ml,Baby Care,BabyBloom,216.00,228.00,18.0,540,17,85
+100218,TinyCloud Baby Powder 200 g,Baby Care,TinyCloud,148.00,166.00,18.0,540,16,64
+100219,TinyCloud Diapers L 36 pcs,Baby Care,TinyCloud,714.00,764.00,18.0,540,13,65
+100220,TinyCloud Baby Cereal 300 g,Baby Care,TinyCloud,285.00,299.00,18.0,540,18,90
+100221,BabyBloom Baby Cereal 300 g,Baby Care,BabyBloom,251.00,275.00,18.0,540,11,44
+100222,LittleNest Feeding Bottle 250 ml,Baby Care,LittleNest,242.00,266.00,18.0,540,14,42
+100223,LittleNest Baby Lotion 200 ml,Baby Care,LittleNest,199.00,208.00,18.0,540,10,40
+100224,BabyBloom Baby Shampoo 200 ml,Baby Care,BabyBloom,170.00,193.00,18.0,540,13,39
+100225,TinyCloud Baby Lotion 200 ml,Baby Care,TinyCloud,210.00,231.00,18.0,540,15,75
+100226,LittleNest Baby Oil 200 ml,Baby Care,LittleNest,180.00,191.00,18.0,540,18,90
+100227,TinyCloud Diapers M 22 pcs,Baby Care,TinyCloud,425.00,467.00,18.0,540,16,64
+100228,LittleNest Baby Soap 75 g,Baby Care,LittleNest,63.00,63.00,18.0,540,14,56
+100229,TinyCloud Baby Shampoo 200 ml,Baby Care,TinyCloud,173.00,198.00,18.0,540,17,68
+100230,LittleNest Baby Wipes 72 pcs,Baby Care,LittleNest,113.00,122.00,18.0,540,15,75
+100231,LittleNest Baby Shampoo 200 ml,Baby Care,LittleNest,179.00,186.00,18.0,540,16,48
+100232,TinyCloud Baby Wipes 72 pcs,Baby Care,TinyCloud,133.00,135.00,18.0,540,17,51
+100233,TinyCloud Feeding Bottle 250 ml,Baby Care,TinyCloud,231.00,233.00,18.0,540,10,40
+100234,TinyCloud Baby Oil 200 ml,Baby Care,TinyCloud,165.00,184.00,18.0,540,12,36
+100235,BabyBloom Baby Powder 200 g,Baby Care,BabyBloom,131.00,135.00,18.0,540,18,54
+100236,BabyBloom Feeding Bottle 250 ml,Baby Care,BabyBloom,238.00,250.00,18.0,540,13,39
+100237,LittleNest Baby Cereal 300 g,Baby Care,LittleNest,280.00,292.00,18.0,540,10,30
+100238,BabyBloom Baby Wipes 72 pcs,Baby Care,BabyBloom,134.00,139.00,18.0,540,18,54
+100239,BabyBloom Baby Soap 75 g,Baby Care,BabyBloom,57.00,58.00,18.0,540,10,40
+100240,LittleNest Diapers M 22 pcs,Baby Care,LittleNest,430.00,468.00,18.0,540,13,39
+100241,TinyCloud Baby Soap 75 g,Baby Care,TinyCloud,57.00,58.00,18.0,540,10,40
+100242,BabyBloom Diapers M 22 pcs,Baby Care,BabyBloom,409.00,438.00,18.0,540,11,44
+100243,BabyBloom Baby Oil 200 ml,Baby Care,BabyBloom,174.00,186.00,18.0,540,11,33
+100244,PawPal Cat Food 1 kg,Pet Care,PawPal,287.00,309.00,28.0,365,13,52
+100245,HappyTails Dog Biscuits 500 g,Pet Care,HappyTails,122.00,138.00,28.0,365,7,35
+100246,HappyTails Pet Treats 70 g,Pet Care,HappyTails,164.00,182.00,28.0,365,14,42
+100247,HappyTails Puppy Food 1 kg,Pet Care,HappyTails,342.00,363.00,28.0,365,9,36
+100248,PawPal Dog Food 1 kg,Pet Care,PawPal,320.00,335.00,28.0,365,7,28
+100249,PawPal Dog Food 3 kg,Pet Care,PawPal,640.00,732.00,28.0,365,11,55
+100250,HappyTails Pet Treats 200 g,Pet Care,HappyTails,315.00,319.00,28.0,365,7,21
+100251,HappyTails Dog Food 3 kg,Pet Care,HappyTails,571.00,635.00,28.0,365,7,28
+100251,HappyTails Dog Food 3 kg,Pet Care,HappyTails,571.00,635.00,28.0,365,7,28
+100252,HappyTails Cat Food 1 kg,Pet Care,HappyTails,303.00,306.00,28.0,365,14,70
+100253,HappyTails Pet Wipes 50 pcs,Pet Care,HappyTails,165.00,175.00,28.0,365,7,35
+100254,PawPal Pet Treats 70 g,Pet Care,PawPal,166.00,188.00,28.0,365,12,60
+100255,FurFeast Pet Treats 200 g,Pet Care,FurFeast,265.00,289.00,28.0,365,10,40
+100256,FurFeast Dog Biscuits 500 g,Pet Care,FurFeast,122.00,126.00,28.0,365,14,70
+100257,FurFeast Pet Wipes 50 pcs,Pet Care,FurFeast,163.00,172.00,28.0,365,7,35
+100258,FurFeast Puppy Food 1 kg,Pet Care,FurFeast,338.00,367.00,28.0,365,10,40
+100259,PawPal Pet Wipes 50 pcs,Pet Care,PawPal,174.00,175.00,28.0,365,14,70
+100260,PawPal Pet Treats 200 g,Pet Care,PawPal,309.00,310.00,28.0,365,10,40
+100261,HappyTails Chew Toy 1 pc,Pet Care,HappyTails,191.00,217.00,28.0,365,10,40
+100262,FurFeast Dog Food 3 kg,Pet Care,FurFeast,560.00,608.00,28.0,365,8,32
+100263,HappyTails Pet Shampoo 200 ml,Pet Care,HappyTails,224.00,227.00,28.0,365,6,30
+100264,PawPal Puppy Food 1 kg,Pet Care,PawPal,327.00,349.00,28.0,365,12,36
+100265,HappyTails Cat Litter 5 kg,Pet Care,HappyTails,348.00,389.00,28.0,365,11,55
+100266,FurFeast Pet Treats 70 g,Pet Care,FurFeast,156.00,160.00,28.0,365,6,30
+100267,PawPal Dog Biscuits 500 g,Pet Care,PawPal,121.00,126.00,28.0,365,7,35
+100268,PawPal Pet Shampoo 200 ml,Pet Care,PawPal,241.00,256.00,28.0,365,13,39
+100269,PawPal Cat Litter 5 kg,Pet Care,PawPal,375.00,394.00,28.0,365,7,21
+100270,FurFeast Cat Food 1 kg,Pet Care,FurFeast,273.00,295.00,28.0,365,13,52
