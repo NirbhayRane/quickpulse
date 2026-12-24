@@ -8,3 +8,4 @@ __pycache__/
 .venv/
 airflow/logs/
 *.log
+airflow/config/
