@@ -1,0 +1,7 @@
+#!/bin/bash
+set -e
+mysql -uroot -p"$MYSQL_ROOT_PASSWORD" <<SQL
+CREATE USER 'debezium'@'%' IDENTIFIED BY '$DEBEZIUM_PASSWORD';
+GRANT RELOAD, SHOW DATABASES, REPLICATION SLAVE, REPLICATION CLIENT ON *.* TO 'debezium'@'%';
+GRANT SELECT ON quickpulse.* TO 'debezium'@'%';
+SQL
